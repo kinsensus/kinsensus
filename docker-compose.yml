@@ -1,0 +1,21 @@
+services:
+  # Panel component: CatPred (MIT) — anchor, self-hosted FastAPI
+  catpred:
+    build: ./tools/catpred
+    restart: unless-stopped
+
+  # Panel component: UniKP (GPL-3.0)
+  # unikp:
+  #   build: ./tools/unikp
+
+  # Panel component: ENKIE (MIT) — Python + R
+  # enkie:
+  #   build: ./tools/enkie
+
+  # Orchestrator: job queue, aggregation, calibration
+  # core:
+  #   build: ./core
+
+  # Web interface
+  # web:
+  #   build: ./web

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Kinsensus"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: "[Adınız]"
+    family-names: "[Soyadınız]"
+    orcid: "https://orcid.org/[____]"
+    affiliation: "Ağrı İbrahim Çeçen University"
+repository-code: "https://github.com/kinsensus/kinsensus"
+license: GPL-3.0

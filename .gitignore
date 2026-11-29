@@ -1,0 +1,16 @@
+# Model weights and large artefacts
+models/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.tar.gz
+
+# Data
+data/raw/
+data/interim/
+*.sqlite
+
+# Environment
+.env
+.venv/
