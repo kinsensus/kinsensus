@@ -1,11 +1,22 @@
 cff-version: 1.2.0
-title: "Kinsensus"
 message: "If you use this software, please cite it as below."
+title: "Kinsensus: a benchmark for whether kcat predictors respond to point mutations"
+abstract: >-
+  Curated wild-type/mutant enzyme pairs from DLKcat and scripts that measure
+  whether released kcat predictors change their prediction when a sequence
+  carries a point mutation.
 type: software
 authors:
-  - given-names: "[Adınız]"
-    family-names: "[Soyadınız]"
-    orcid: "https://orcid.org/[____]"
-    affiliation: "Ağrı İbrahim Çeçen University"
+  - family-names: "Karatas"
+    given-names: "Ersin"
+    affiliation: "Agri Ibrahim Cecen University"
+    orcid: "https://orcid.org/0000-0001-6848-7618"
+version: "0.1.0"
+date-released: "2026-12-18"
+license: GPL-3.0-or-later
 repository-code: "https://github.com/kinsensus/kinsensus"
-license: GPL-3.0
+keywords:
+  - enzyme kinetics
+  - kcat prediction
+  - benchmark
+  - protein mutation
